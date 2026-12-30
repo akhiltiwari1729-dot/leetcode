@@ -17,9 +17,7 @@ class Solution {
             }
 
         }
-        for(int k=0;k<ans.length;k++){
-            arr[k]=ans[k];
+      System.arraycopy(ans,0,arr,0,arr.length);
         }
         
     }
-}
