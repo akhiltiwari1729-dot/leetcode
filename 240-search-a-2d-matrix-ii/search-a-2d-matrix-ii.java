@@ -10,11 +10,11 @@ int row = 0;
             }
             else if (matrix[row][col] < target) {
                  row++;
-                // What should you decrease?
+        
             }
             else {
                 col--;
-                // What should you increase?
+
             }
         }
 
